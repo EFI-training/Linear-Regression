@@ -1,5 +1,5 @@
 ---
-title: "CDCS 2026 Regression"
+title: "Regression"
 author: "Fang Jackson-Yang"
 date: "2026-05-17"
 output: bookdown::pdf_document2
